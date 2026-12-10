@@ -1,0 +1,5 @@
+cenario,juro_real,pib_2027,primario_focus_2027,divida_inicial,data_divida,primario_que_estabiliza,var_divida_pp,selic_focus_2027,ipca_focus_2027
+Juro real de 5% a.a.,5.000,0.899,-0.400,83.700,2026-10-01,3.402,3.802,13.000,5.189
+Juro real de 6% a.a.,6.000,0.899,-0.400,83.700,2026-10-01,4.232,4.632,13.000,5.189
+Juro real de 7% a.a.,7.000,0.899,-0.400,83.700,2026-10-01,5.061,5.461,13.000,5.189
+Selic real do Focus (fim de 2027),7.426,0.899,-0.400,83.700,2026-10-01,5.415,5.815,13.000,5.189

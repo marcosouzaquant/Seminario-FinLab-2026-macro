@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.8pt" height="432pt" viewBox="0 0 820.8 432" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-10T14:48:11.338489</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432 
+L 820.8 432 
+L 820.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 221.616 380.16 
+L 779.76 380.16 
+L 779.76 60.48 
+L 221.616 60.48 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 281.889269 143.952 
+L 578.74003 143.952 
+L 578.74003 104.88 
+L 281.889269 104.88 
+z
+" clip-path="url(#p4d83f63539)" style="fill: #14213d"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 281.889269 214.992 
+L 651.163937 214.992 
+L 651.163937 175.92 
+L 281.889269 175.92 
+z
+" clip-path="url(#p4d83f63539)" style="fill: #14213d"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 281.889269 286.032 
+L 723.500586 286.032 
+L 723.500586 246.96 
+L 281.889269 246.96 
+z
+" clip-path="url(#p4d83f63539)" style="fill: #14213d"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 281.889269 357.072 
+L 754.389818 357.072 
+L 754.389818 318 
+L 281.889269 318 
+z
+" clip-path="url(#p4d83f63539)" style="fill: #14213d"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 281.889269 380.16 
+L 281.889269 60.48 
+" clip-path="url(#p4d83f63539)" style="fill: none; stroke: #e3e7ec; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m27339d54ea" d="M 0 0 
+L 0 3.5 
+" style="stroke: #4a5568; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m27339d54ea" x="281.889269" y="380.16" style="fill: #4a5568; stroke: #4a5568; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4a5568" x="281.889269" y="398.556484" transform="rotate(-0 281.889269 398.556484)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 369.146989 380.16 
+L 369.146989 60.48 
+" clip-path="url(#p4d83f63539)" style="fill: none; stroke: #e3e7ec; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m27339d54ea" x="369.146989" y="380.16" style="fill: #4a5568; stroke: #4a5568; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4a5568" x="369.146989" y="398.556484" transform="rotate(-0 369.146989 398.556484)">1</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 456.404708 380.16 
+L 456.404708 60.48 
+" clip-path="url(#p4d83f63539)" style="fill: none; stroke: #e3e7ec; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m27339d54ea" x="456.404708" y="380.16" style="fill: #4a5568; stroke: #4a5568; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4a5568" x="456.404708" y="398.556484" transform="rotate(-0 456.404708 398.556484)">2</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 543.662427 380.16 
+L 543.662427 60.48 
+" clip-path="url(#p4d83f63539)" style="fill: none; stroke: #e3e7ec; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m27339d54ea" x="543.662427" y="380.16" style="fill: #4a5568; stroke: #4a5568; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4a5568" x="543.662427" y="398.556484" transform="rotate(-0 543.662427 398.556484)">3</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 630.920146 380.16 
+L 630.920146 60.48 
+" clip-path="url(#p4d83f63539)" style="fill: none; stroke: #e3e7ec; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m27339d54ea" x="630.920146" y="380.16" style="fill: #4a5568; stroke: #4a5568; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4a5568" x="630.920146" y="398.556484" transform="rotate(-0 630.920146 398.556484)">4</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 718.177865 380.16 
+L 718.177865 60.48 
+" clip-path="url(#p4d83f63539)" style="fill: none; stroke: #e3e7ec; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m27339d54ea" x="718.177865" y="380.16" style="fill: #4a5568; stroke: #4a5568; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4a5568" x="718.177865" y="398.556484" transform="rotate(-0 718.177865 398.556484)">5</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4a5568" x="500.688" y="418.9575" transform="rotate(-0 500.688 418.9575)">Resultado primário que estabiliza a dívida, % do PIB</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13">
+      <defs>
+       <path id="mf69988033d" d="M 0 0 
+L -3.5 0 
+" style="stroke: #4a5568; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mf69988033d" x="221.616" y="124.416" style="fill: #4a5568; stroke: #4a5568; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #4a5568" x="214.616" y="130.114828" transform="rotate(-0 214.616 130.114828)">Juro real de 5% a.a.</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mf69988033d" x="221.616" y="195.456" style="fill: #4a5568; stroke: #4a5568; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #4a5568" x="214.616" y="201.154828" transform="rotate(-0 214.616 201.154828)">Juro real de 6% a.a.</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mf69988033d" x="221.616" y="266.496" style="fill: #4a5568; stroke: #4a5568; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #4a5568" x="214.616" y="272.194828" transform="rotate(-0 214.616 272.194828)">Juro real de 7% a.a.</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mf69988033d" x="221.616" y="337.536" style="fill: #4a5568; stroke: #4a5568; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 15px; font-family: 'DejaVu Sans'; fill: #4a5568" transform="translate(75.015219 334.984096)">Selic real do Focus</text>
+      <text style="font-size: 15px; font-family: 'DejaVu Sans'; fill: #4a5568" transform="translate(132.118344 352.987025)">(7,4% a.a.)</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_17">
+    <path d="M 246.986182 380.16 
+L 246.986182 60.48 
+" clip-path="url(#p4d83f63539)" style="fill: none; stroke: #c2410c; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 281.889269 380.16 
+L 281.889269 60.48 
+" clip-path="url(#p4d83f63539)" style="fill: none; stroke: #4a5568; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 221.616 380.16 
+L 221.616 60.48 
+" style="fill: none; stroke: #e3e7ec; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 221.616 380.16 
+L 779.76 380.16 
+" style="fill: none; stroke: #e3e7ec; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="585.720647" y="128.312484" transform="rotate(-0 585.720647 128.312484)">3,4%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="658.144554" y="199.352484" transform="rotate(-0 658.144554 199.352484)">4,2%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="730.481203" y="270.392484" transform="rotate(-0 730.481203 270.392484)">5,1%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="761.370436" y="341.432484" transform="rotate(-0 761.370436 341.432484)">5,4%</text>
+   </g>
+   <g id="text_16">
+    <g id="patch_9">
+     <path d="M 252.006799 90.667281 
+L 620.523987 90.667281 
+L 620.523987 72.186188 
+L 252.006799 72.186188 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c2410c" x="253.966799" y="85.344" transform="rotate(-0 253.966799 85.344)">Primário esperado para 2027 (Focus): −0,4% do PIB</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4d83f63539">
+   <rect x="221.616" y="60.48" width="558.144" height="319.68"/>
+  </clipPath>
+ </defs>
+</svg>

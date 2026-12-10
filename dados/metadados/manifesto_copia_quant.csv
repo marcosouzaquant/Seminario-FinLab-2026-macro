@@ -1,0 +1,13 @@
+arquivo,origem,sha256,bytes
+dados/base_quant/calendario_eventos.csv,Seminario-FinLab (projeto Quant; coleta de 10/12/2026; corte 27/11/2026),05318017138cb238aeafe8f9747cea2b0f5de4aec5c54f4368374b55487a8e35,19221
+dados/base_quant/calendario_pregoes.csv,Seminario-FinLab (projeto Quant; coleta de 10/12/2026; corte 27/11/2026),b6c720b28cf216b68be7e3580951e66f3d4c5c4a4c2d995e0bedf9dc99648ad2,41418
+dados/base_quant/cdi_diario.csv,Seminario-FinLab (projeto Quant; coleta de 10/12/2026; corte 27/11/2026),c3ed9be85f376d888d28da3030bf706229579ae45e995c3569ecc845c5abab16,72902
+dados/base_quant/controles_externos.csv,Seminario-FinLab (projeto Quant; coleta de 10/12/2026; corte 27/11/2026),3c5bec1a34a4c390e67dbcc8b4a5affa6512970838c6a0c570178c8f748f2367,225833
+dados/base_quant/focus.csv,Seminario-FinLab (projeto Quant; coleta de 10/12/2026; corte 27/11/2026),1fcf8b5e961bd4304d02a1832de4ddd870759ef5466827dbb793b712a60b3af0,385060
+dados/base_quant/fontes_quant.csv,Seminario-FinLab (projeto Quant; coleta de 10/12/2026; corte 27/11/2026),e557fe61b4b1a8693c6ed695883abd91fec8fc1caa929e84e3031cf68f4c7e88,10602
+dados/base_quant/futuros_diarios.csv,Seminario-FinLab (projeto Quant; coleta de 10/12/2026; corte 27/11/2026),c374eb52978925d5690224fa2aa0e82980857768a3f4b892eb43dd5daad61e18,575951
+dados/base_quant/indices_diarios.csv,Seminario-FinLab (projeto Quant; coleta de 10/12/2026; corte 27/11/2026),999833bdbcebe983649c1c69c5b7bd52b00912633b2c3790f9d801c130b5d9e6,830891
+dados/base_quant/juros_tesouro.csv,Seminario-FinLab (projeto Quant; coleta de 10/12/2026; corte 27/11/2026),b64e10be014e5cd43901081f9f80f5aae902d374a278af4ccd6baf57cce8756d,219600
+dados/base_quant/ptax.csv,Seminario-FinLab (projeto Quant; coleta de 10/12/2026; corte 27/11/2026),061f617933fd2c7bf902369b23b9437f6a0f89b25a6a4d4610e3ca86d4d52422,90047
+dados/base_quant/selic_meta.csv,Seminario-FinLab (projeto Quant; coleta de 10/12/2026; corte 27/11/2026),1999beb221cac39cbeed9b318ac0ed94c615910b2957c528ee0245ae9787055d,87246
+dados/brutos/tesouro/PrecoTaxaTesouroDireto.csv,Seminario-FinLab (projeto Quant; coleta de 10/12/2026; corte 27/11/2026),078875dd55ff20f27d9cfe35795fab59dde632d584a751c72562378bd92fb461,14769410
